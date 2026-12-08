@@ -3,6 +3,7 @@ services:
     name: listing-search-backend
     runtime: docker
     dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
     region: oregon
     plan: free
     healthCheckPath: /api/search
