@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: listing-search-backend
+    runtime: java
+    region: oregon
+    plan: free
+    buildCommand: cd backend && mvn -B package -DskipTests
+    startCommand: java -jar backend/target/listing-search-0.0.1-SNAPSHOT.jar
+    envVars:
+      - key: JAVA_VERSION
+        value: 21
+    healthCheckPath: /api/search
