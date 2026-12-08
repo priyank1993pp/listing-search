@@ -1,6 +1,8 @@
 # Listing Search
 
 **GitHub:** https://github.com/priyank1993pp/listing-search
+**Frontend:** https://priyank1993pp.github.io/listing-search/
+**Backend:** https://listing-search-backend.onrender.com
 
 A full-stack property listing search application built with **Spring Boot 3.4 / Java 21** and **React 19 / TypeScript / Vite**.
 
